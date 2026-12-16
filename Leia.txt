@@ -1,0 +1,37 @@
+--[[
+TROPA DO HG - https://discord.gg/X33UB9tTgZ
+Vírus Community - https://discord.gg/tZBSrS8bkM
+
+🇧🇷 - PT
+
+GameFixer Mobile foi desenvolvido baseado na versão original do Game Tweaker, trazendo todas as melhorias e ajustes que a comunidade já conhece - mas com foco total em dispositivos móveis, performance otimizada e maior estabilidade.
+
+Este projeto foi feito do zero por HG & P.E.I.X.E, com dedicação e empenho para entregar uma ferramenta eficiente, prática e estável para melhorar sua experiência em jogos no Android.
+
+O GameFixer Mobile tem como inspiração a versão para PC compartilhada pelo criador no VK -  confira mais no link do projeto original: https://m.vk.com/@gorskinscripts-game-tweaker-sdelai-igru-priyatnee
+
+
+🇺🇸 - ING
+
+GameFixer Mobile was developed based on the original Game Tweaker version, bringing all the improvements and adjustments that the community already knows - but with a total focus on mobile devices, optimized performance, and greater stability.
+
+This project was built from scratch by HG & P.E.I.X.E, with dedication and commitment to deliver an efficient, practical, and stable tool to improve your Android gaming experience. 
+
+GameFixer Mobile is inspired by the PC version shared by the creator on VK - check out more at the original project link: https://m.vk.com/@gorskinscripts-game-tweaker-sdelai-igru-priyatnee
+
+🇪🇸 - ESP
+
+GameFixer Mobile se desarrolló a partir de la versión original de Game Tweaker, incorporando todas las mejoras y ajustes que la comunidad ya conoce, pero con un enfoque total en dispositivos móviles, un rendimiento optimizado y mayor estabilidad.
+
+Este proyecto fue desarrollado desde cero por HG y P.E.I.X.E., con dedicación y compromiso para ofrecer una herramienta eficiente, práctica y estable que mejore tu experiencia de juego en Android.
+
+GameFixer Mobile está inspirado en la versión para PC compartida por el creador en VK. Descubre más en el enlace del proyecto original: https://m.vk.com/@gorskinscripts-game-tweaker-sdelai-igru-priyatnee
+
+🇮🇩 - IND
+
+GameFixer Mobile dikembangkan berdasarkan versi Game Tweaker asli, menghadirkan semua peningkatan dan penyesuaian yang sudah dikenal komunitas - tetapi dengan fokus total pada perangkat seluler, performa yang dioptimalkan, dan stabilitas yang lebih baik.
+
+Proyek ini dibangun dari awal oleh HG & P.E.I.X.E, dengan dedikasi dan komitmen untuk menghadirkan alat yang efisien, praktis, dan stabil untuk meningkatkan pengalaman bermain game Android Anda.
+
+GameFixer Mobile terinspirasi oleh versi PC yang dibagikan oleh pembuatnya di VK - lihat selengkapnya di tautan proyek aslinya: https://m.vk.com/@gorskinscripts-game-tweaker-sdelai-igru-priyatnee
+]]
